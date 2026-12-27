@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Laura e Vitor//Cha de cozinha//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cha-de-cozinha-14-02-2027@vitor-htg.github.io
+DTSTAMP:20261227T030000Z
+DTSTART:20270214T160000
+DTEND:20270214T190000
+SUMMARY:Chá de cozinha da Laura e do Vítor
+LOCATION:Rua Ricieri Pampado\, 261\, São Manuel - SP
+DESCRIPTION:Convite: https://vitor-htg.github.io/cha-de-cozinha/convite/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chá de cozinha da Laura e do Vítor
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
